@@ -1,0 +1,369 @@
+html {
+    font-size: 62.5%;
+    /* box-sizing: border-box; */
+}
+*, *:before, *:after{
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+body {
+    font-family: "Rubik", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.8;
+    /* background-color: red; */
+}
+h1, h2, h3 {
+    font-weight: 900;
+    margin: 2rem 0;
+}
+h1 {
+    font-size: 5rem;
+}
+h2 {
+    font-size: 4.6rem;
+}
+h3 {
+    font-size: 3rem;
+}
+a {
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Header */
+header{
+    height: 66.2rem;
+    background-color: #145233;
+}
+
+.header__navegacion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.header__marca{
+    font-size: 2.2rem;
+    color: #fdfcf0;
+    font-weight: 400;
+}
+
+.header__direccion{
+    color: #fdfcf0;
+    font-weight: 300;
+    font-size: 1.7rem;
+
+}
+
+.navegacion{
+    display: flex;
+    gap: 2rem;
+}
+
+.navegacion__link{
+    color: #fdfcf0;
+    font-weight: 300;
+    font-size: 1.8rem;
+}
+
+.redesSociales{
+    display: flex;
+    gap: 2rem;
+}
+.header__contenido{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4rem;
+}
+
+.header__titulo{
+    color: #fdfcf0;
+    font-weight: 500;
+    font-size: 4.7rem;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.header__texto{
+    color: #fdfcf0;
+    font-size: 2.4rem;
+    font-weight: 300;
+    padding: 0 2rem 0 0;
+}
+
+.header__imagen{
+    /* 584 × 520 px */
+    width: 58.4rem;
+    height: 52.0rem;
+    object-fit: cover;
+}
+
+.btn-header{
+    padding: 1.3rem;
+    background-color: #145233;
+    color: #fdfcf0;
+    border: 2px solid #fdfcf0;
+    border-radius: 4px;
+    /* width: auto; */
+}
+
+.header__informacion{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+
+/* seccion que hacemos */
+.que-hacemos__contenedor{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.que-hacemos__heading{
+    font-weight: 700;
+    color: #145233;
+}
+
+.que-hacemos__servicio{
+    width: 37.8rem;
+    height: 39.2rem;
+
+}
+
+.que-hacemos__imagen{
+    width: 37.9rem;
+    height: 26.0rem;
+}
+
+.que-hacemos__texto{
+    color: #145233;
+    font-weight: 400;
+    font-size: 2rem;
+    margin-top: 1.9rem;
+
+}
+
+/* Seccion motivos */
+.meta__contenido{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 30rem;
+}
+
+.meta__titulo{
+    margin: 0;
+    width: 38.9rem;
+    text-align: left;
+    font-weight: 600;
+    color: #145233;
+    font-size: 4.6rem;
+    line-height: 1.3;
+}
+
+.meta_textos{
+    width: 77.8rem;
+}
+
+.meta_texto{
+    text-align: left;
+    font-size: 2rem;
+    color: #145233;
+    font-weight: 400;
+}
+
+/* testimoniales */
+.testimoniales__contenido{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* 298 * 306 */
+    gap: 3rem;
+}
+
+.testimoniales__evaluacion{
+    display: flex;
+}
+
+.testimoniales__testimonial{
+    margin-top: 2rem;
+    width: 29.8rem;
+    height: 30.6rem;
+
+}
+
+.testimoniales__titulo{
+    font-weight: 400;
+    color: #145233;
+}
+
+.testimoniales__texto{
+    color: #145233;
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+.testimoniales__autor{
+    color: #145233;
+    font-weight: 500;    
+}
+
+/* Acerca de */
+.acercade{
+    background-color: #e2e1cf;
+}
+
+.acercade__titulo{
+    color: #145233;
+    font-weight: 400;
+    line-height: 1.2;
+    padding-right: 10rem;
+    font-size: 4.6rem;
+    margin-top: 5.8rem;
+}
+
+.acercade__logro{
+    color: #145233;
+    font-size: 2.3rem;
+    font-weight: 300;
+}
+
+.acercade__logro--semibold{
+    font-weight: 400;
+}
+
+.acercade__contenido{
+    display: flex;
+    justify-content: space-between;
+}
+
+.acercade__logros{
+    width: 100%;
+    text-align: left;
+}
+
+.acercade__imagen{
+    width: 77.9rem;
+    height: 52.0rem;
+
+}
+
+/* footer */
+.footer{
+    background-color: #145233;
+    padding: 7rem 0;
+}
+
+.footer__contenedor{
+    display: flex;
+    gap: 2rem;
+}
+
+
+.footer__titulo{
+    font-size: 4.1rem;
+    color: #fdfcf0;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.footer__recetas{
+    display: flex;
+    align-items: start;
+    gap: 4rem;
+}
+
+.footer__receta{
+
+}
+
+
+.footer__tituloReceta{
+    font-size: 4.2rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    
+}
+
+.footer__fechaReceta{
+    margin-top: 2.3rem;
+    display: block;
+}
+
+.footer__textoReceta{
+    font-size: 2.1rem;
+    font-weight: 300;
+    text-align: left;
+    margin-top: 4.3rem;
+}
+
+
+/* utilidades */
+.btn{
+    padding: 1.3rem 2.3rem;
+    background-color: #145233;
+    color: #fdfcf0;
+    border: 1px solid #fdfcf0;
+    border-radius: 4px;
+}
+
+.m-0{
+    margin: 0;
+}
+
+.mt-5{
+    margin-top: 2rem;
+}
+
+
+
+.w-16{
+    width: 1.6rem;
+}
+.h-16{
+    height: 1.6rem;
+}
+
+.bg-white{
+    background-color: white;
+}
+.color-white{
+    color: #fdfcf0;
+}
+
+.uppercase{
+    text-transform: uppercase;
+}
+
+.border{
+    border: 1px solid red
+}
+
+.block-spacer{
+    margin: 0 12rem;
+    height: 6rem;
+}
+
+
