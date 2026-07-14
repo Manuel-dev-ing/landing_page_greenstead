@@ -15,6 +15,9 @@
     --text-lg: 1.8rem;
     --text-xl: 2rem;
     --text-2xl: 2.4rem;
+    --text-3xl: 3rem; /* 3rem (30px) */ 
+    --text-4xl: 3.6rem;
+    --text-5xl: 4.8rem;
 
 
     /* font family */
@@ -98,17 +101,31 @@ img {
 }
 
 .header__marca{
-    font-size: 2.2rem;
+    font-size: var(--text-xl);
     color: #fdfcf0;
     font-weight: 400;
 }
 
+@media (min-width: 768px){
+    .header__marca{
+        font-size: var(--text-2xl);
+    }
+}
+
+
 .header__direccion{
     color: #fdfcf0;
     font-weight: 300;
-    font-size: 1.7rem;
+    font-size: var(--text-lg);
 
 }
+
+@media (min-width: 768px){
+    .header__direccion{
+        font-size: var(--text-xl);
+    }
+}
+
 
 .navegacion{
     display: flex;
@@ -118,7 +135,13 @@ img {
 .navegacion__link{
     color: #fdfcf0;
     font-weight: 300;
-    font-size: 1.8rem;
+    font-size: var(--text-sm);
+}
+
+@media (min-width: 768px){
+    .navegacion__link{
+        font-size: var(--text-lg);
+    }
 }
 
 .redesSociales{
@@ -144,14 +167,14 @@ img {
 .header__titulo{
     color: #fdfcf0;
     font-weight: 500;
-    font-size: 3.2rem;/*sm*/
+    font-size: var(--text-3xl);
     margin: 0;
     line-height: 1.2;
 }
 
 @media (min-width: 768px){
     .header__titulo{
-        font-size: 4.7rem;/* >= md*/
+        font-size: var(--text-5xl);
         line-height: 1.3;
 
     }
@@ -159,20 +182,19 @@ img {
 
 .header__texto{
     color: #fdfcf0;
-    font-size: 1.5rem;
+    font-size: var(--text-lg);
     font-weight: 300;
     padding: 0 2rem 0 0;
 }
 
 @media (min-width: 768px){
     .header__texto{
-        font-size: 2.4rem;
+        font-size: var(--text-2xl);
         
     }
 }
 
 .header__imagen{
-    /* 584 × 520 px */
     width: 100%;
     max-width: 58.4rem;
     object-fit: cover;
@@ -191,6 +213,7 @@ img {
     flex-direction: column;
     justify-content: space-evenly;
     align-items: start;
+    padding-block: 2rem;
 }
 
 
@@ -207,7 +230,7 @@ img {
     .que-hacemos__contenedor{
         flex-direction: row;
         justify-content: space-between;
-        padding-block: 8rem;    
+        padding-block: 5rem;    
 
     }
 }
@@ -215,17 +238,12 @@ img {
 .que-hacemos__heading{
     font-weight: 700;
     color: #145233;
-    font-size: 3.1rem;
-    /* margin: 0 auto; */
-}
-
-@media (min-width: 768px){
-    
+    font-size: var(--text-3xl);
 }
 
 @media (min-width: 768px){
     .que-hacemos__heading{
-        font-size: 4.2rem;
+        font-size: var(--text-4xl)
 
     }
 }
@@ -247,9 +265,14 @@ img {
 .que-hacemos__texto{
     color: #145233;
     font-weight: 400;
-    font-size: 2rem;
+    font-size: var(--text-lg);
     margin-top: 1.9rem;
+}
 
+@media (min-width: 768px){
+    .que-hacemos__texto{
+        font-size: var(--text-xl);
+    }
 }
 
 /* Seccion motivos */
@@ -273,13 +296,13 @@ img {
     text-align: left;
     font-weight: 600;
     color: #145233;
-    font-size: 2.6rem;
+    font-size: var(--text-2xl);
     line-height: 1.3;
 }
 
 @media (min-width: 768px){
     .meta__titulo{
-        font-size: 4.6rem;
+        font-size: var(--text-3xl);
     }
 }
 
@@ -292,14 +315,14 @@ img {
 
 .meta__texto{
     text-align: left;
-    font-size: 1.6rem;
+    font-size: var(--text-lg);
     color: #145233;
     font-weight: 400;
 }
 
 @media (min-width: 768px){
     .meta__texto{
-        font-size: 2rem;
+        font-size: var(--text-xl);
     }
 }
 
@@ -338,9 +361,17 @@ img {
 
 .testimoniales__texto{
     color: #145233;
-    font-size: 1.8rem;
+    font-size: var(--text-base);
     font-weight: 400;
 }
+
+@media (min-width: 768px){
+    .testimoniales__texto{
+        font-size: var(--text-xl);
+
+    }
+}
+
 
 .testimoniales__autor{
     color: #145233;
@@ -363,13 +394,13 @@ img {
     color: #145233;
     font-weight: 400;
     line-height: 1.2;
-    font-size: 2.6rem;
+    font-size: var(--text-2xl);
     margin-top: 5.8rem;
 }
 
 @media (min-width: 768px){
     .acercade__titulo{
-        font-size: 4.6rem;
+        font-size: var(--text-5xl);
         padding-right: 10rem;
 
     }
@@ -377,13 +408,13 @@ img {
 
 .acercade__logro{
     color: #145233;
-    font-size: 1.8rem;
+    font-size: var(--text-lg);
     font-weight: 300;
 }
 
 @media (min-width: 768px){
     .acercade__logro{
-        font-size: 2.3rem;
+        font-size: var(--text-2xl);
 
     }
 }
@@ -420,7 +451,6 @@ img {
 .acercade__imagen{
     width: 77.9rem;
     height: 52.0rem;
-    /* aspect-ratio:700/520; */
     object-fit: cover;
 
 }
@@ -447,7 +477,7 @@ img {
 
 
 .footer__titulo{
-    font-size: 2.5rem;
+    font-size: var(--text-2xl);
     color: #fdfcf0;
     font-weight: 400;
     line-height: 1.2;
@@ -456,7 +486,7 @@ img {
 
 @media (min-width: 768px){
     .footer__titulo{
-        font-size: 4.1rem;
+        font-size: var(--text-4xl);
     }
 }
 
@@ -488,7 +518,7 @@ img {
 
 
 .footer__tituloReceta{
-    font-size: 2.5rem;
+    font-size: var(--text-2xl);
     font-weight: 400;
     letter-spacing: 2px;
     line-height: 1.3;
@@ -497,7 +527,7 @@ img {
 
 @media (min-width: 768px){
     .footer__tituloReceta{
-        font-size: 4.2rem;
+        font-size: var(--text-4xl);
     }
 }
 
@@ -508,15 +538,17 @@ img {
 }
 
 .footer__textoReceta{
-    font-size: 1.7rem;
+    font-size: var(--text-base);
     font-weight: 300;
     text-align: left;
-    margin-top: 4.3rem;
+    margin-top: 2rem;
 }
 
 @media (min-width: 768px){
     .footer__textoReceta{
-        font-size: 2.1rem;
+        font-size: var(--text-xl);
+        margin-top: 4.3rem;
+        
     }
 }
 
